@@ -177,7 +177,7 @@ export const projects: Project[] = [
     title: 'Roll a Fish',
     tag: 'In development',
     link: 'https://www.roblox.com/games/121020937028980/Roll-a-Fish',
-    description: "Game I'm building with Boe and Lucas under Hollow Games Studios. You spin a roller to catch fish, then your own restaurant cooks and sells meals made from what you caught. It's the biggest thing I've worked on so far — I do a lot of the systems, the worlds and the cutscenes.",
+    description: "Game I'm building with Boe under Hollow Games Studios. You spin a roller to catch fish, then your own restaurant cooks and sells meals made from what you caught. It's the biggest thing I've worked on so far — I do a lot of the systems, the worlds and the cutscenes.",
     features: [
       'Six worlds, each with its own plot, 20 stud-built fish, crops and dishes',
       'Rare catches play a cinematic film with mutation effects and an odds counter',
@@ -374,18 +374,37 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'sword-combo',
-    title: 'Sword Combo',
+    id: 'animations',
+    title: 'Animations',
     tag: 'Animation',
-    description: 'A 5-hit full-body sword combo I made for a commission pitch — cartoony but not goofy, and the same combo plays on both R6 and R15 rigs.',
+    description: "Character animation is the newest thing I do. I key it by hand in Studio, on both R6 and R15, and check every clip in the running game before it ships.",
     features: [
-      'Five hits that chain straight into each other',
-      'One set of key poses, retargeted to R6 and R15',
-      'Swing trail fires on animation markers, so the effect stays in sync with every hit',
+      'Full-body combat combos that chain hit into hit',
+      'One set of key poses retargeted across R6 and R15',
+      'NPC loops — sitting, eating, idling — that have to read from across the room',
+      'Effects fired from animation markers so they stay in sync with the hit',
     ],
     subsections: [
       {
+        title: 'Sword combo',
+        note: 'A 5-hit full-body combo made for a commission pitch — cartoony but not goofy, and the same combo plays on both R6 and R15 rigs.',
         images: ['/projects/sword-combo/01.mp4', '/projects/sword-combo/02.mp4'],
+      },
+      {
+        title: 'Roll a Fish — restaurant customers',
+        note: 'Keying the customer animations in Studio: they sit down, eat the dish and react, and the loop has to hold up with a room full of them.',
+        images: [
+          '/projects/animations/raf-01.mp4',
+          '/projects/animations/raf-02.mp4',
+          '/projects/animations/raf-03.mp4',
+          '/projects/animations/raf-04.mp4',
+          '/projects/animations/raf-05.mp4',
+          '/projects/animations/raf-06.mp4',
+        ],
+      },
+      {
+        title: 'Roll a Fish — in game',
+        images: ['/projects/animations/raf-world.mp4'],
       },
     ],
   },
