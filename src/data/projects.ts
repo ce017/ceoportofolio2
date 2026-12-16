@@ -173,6 +173,73 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'roll-a-fish',
+    title: 'Roll a Fish',
+    tag: 'In development',
+    link: 'https://www.roblox.com/games/121020937028980/Roll-a-Fish',
+    description: "Game I'm building with Boe and Lucas under Hollow Games Studios. You spin a roller to catch fish, then your own restaurant cooks and sells meals made from what you caught. It's the biggest thing I've worked on so far — I do a lot of the systems, the worlds and the cutscenes.",
+    features: [
+      'Six worlds, each with its own plot, 20 stud-built fish, crops and dishes',
+      'Rare catches play a cinematic film with mutation effects and an odds counter',
+      '"Deep Dive" rebirth — each rebirth takes you deeper, with its own cutscene',
+      'Restaurant plots with tiers, farms and customers',
+      'Robux shop, timed offers and welcome-back claims',
+      'Tutorial A/B variants and analytics funnels to see where players drop',
+      'Staff tools: player data reset with backups, test commands for every moment',
+    ],
+    subsections: [
+      {
+        images: [
+          '/projects/roll-a-fish/01.jpg',
+          '/projects/roll-a-fish/02.jpg',
+          '/projects/roll-a-fish/03.jpg',
+          '/projects/roll-a-fish/04.jpg',
+          '/projects/roll-a-fish/05.jpg',
+          '/projects/roll-a-fish/06.jpg',
+          '/projects/roll-a-fish/07.jpg',
+          '/projects/roll-a-fish/08.jpg',
+          '/projects/roll-a-fish/09.jpg',
+          '/projects/roll-a-fish/10.jpg',
+          '/projects/roll-a-fish/11.jpg',
+          '/projects/roll-a-fish/12.jpg',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'samurai-game',
+    title: 'Samurai',
+    tag: 'In development',
+    description: 'An R6 samurai game set in a cherry orchard. Everything is built to our own look rather than copying the reference — faceted low-poly ground, cloud-pad cherry trees and a soft golden afternoon.',
+    features: [
+      'Faceted triangle ground with petal pools instead of Roblox terrain',
+      'Tachi combat — draw, combo, heavy and block',
+      'Blender models: katana and saya, hats, lanterns and dojo props',
+      'Custom R6 animation set authored as data and verified in Studio',
+    ],
+    subsections: [
+      {
+        title: 'The orchard',
+        images: [
+          '/projects/samurai-game/01.jpg',
+          '/projects/samurai-game/02.jpg',
+        ],
+      },
+      {
+        title: 'Katana — modelled in Blender',
+        note: 'Both swords are modelled and textured in Blender, then baked down to a tri and texture budget a Roblox game can run.',
+        images: [
+          '/projects/samurai-game/03.jpg',
+          '/projects/samurai-game/04.jpg',
+          '/projects/samurai-game/05.jpg',
+          '/projects/samurai-game/06.jpg',
+          '/projects/samurai-game/07.jpg',
+          '/projects/samurai-game/08.jpg',
+        ],
+      },
+    ],
+  },
+  {
     id: 'the-mansion',
     title: 'The Mansion',
     link: 'https://www.roblox.com/games/94459276778774/The-Mansion',
@@ -355,6 +422,38 @@ export const projects: Project[] = [
 
   // ── Websites ────────────────────────────────────────────────────────────────
   {
+    id: 'level-madness',
+    title: 'Level Madness',
+    tag: 'In development',
+    description: 'My Roblox remake of Level Devil. The whole thing is drawn as true 2D in a ScreenGui — no 3D rooms, no avatar — so it looks and plays like the original.',
+    features: [
+      'Custom 60 Hz box physics instead of Roblox characters',
+      'Trap timelines per room, with server-side progress checks',
+      'One sprite atlas for every room, menu and background',
+      'Island map door select and a walking map runner',
+      'A room builder tool that turns ASCII layouts into levels',
+    ],
+    subsections: [],
+  },
+  {
+    id: 'neon-rng',
+    title: "NEON'S NEON RNG",
+    description: 'An aura RNG game I worked on with another developer. I rebuilt the inventory UI and fixed the roll and aura bugs — auras that froze your character, quick rolls fighting the normal cooldown, and Cmdr commands silently cancelling each other out.',
+    subsections: [],
+  },
+  {
+    id: 'naval-war-tycoon',
+    title: 'Naval War Tycoon',
+    description: 'A tycoon where you build up an island and send troops by ship to take neutral points. I built most of the systems behind it.',
+    features: [
+      'Plot and zone system — buy a zone and it fades away to reveal buildable ground',
+      'Building economy with production, storage caps and a model-driven shop',
+      'Troop to ship to conquer pipeline, with island pathfinding and combat',
+      'Figma-designed building shop and a responsive mobile HUD',
+    ],
+    subsections: [],
+  },
+  {
     id: 'tropify',
     group: 'Websites',
     title: 'Tropify Events',
@@ -451,6 +550,20 @@ export const projects: Project[] = [
   },
 
   // ── Apps & Tools ────────────────────────────────────────────────────────────
+  {
+    id: 'baton',
+    group: 'Apps & Tools',
+    title: 'Baton',
+    tag: 'Open source',
+    description: "A shared workspace for people and their AI assistants — a vault, boards, to-dos and live handoffs, so when I hit a limit or go offline the next session picks up where I left off instead of starting over. Free and open source. It came straight out of Roll a Fish, where two of us kept editing the same place at once.",
+    features: [
+      'Projects with notes, to-dos and locks on areas being worked on',
+      'Live handoffs so a new session continues from the last one',
+      'Self-hostable on Cloudflare Workers, with a desktop app built in Tauri',
+      'Two-way Obsidian sync and Windows notifications',
+    ],
+    subsections: [],
+  },
   {
     id: 'clout',
     group: 'Apps & Tools',
