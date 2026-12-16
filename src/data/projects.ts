@@ -562,7 +562,18 @@ export const projects: Project[] = [
       'Self-hostable on Cloudflare Workers, with a desktop app built in Tauri',
       'Two-way Obsidian sync and Windows notifications',
     ],
-    subsections: [],
+    subsections: [
+      {
+        images: [
+          '/projects/baton/01.jpg',
+          '/projects/baton/02.jpg',
+          '/projects/baton/03.jpg',
+          '/projects/baton/04.jpg',
+          '/projects/baton/05.jpg',
+          '/projects/baton/06.jpg',
+        ],
+      },
+    ],
   },
   {
     id: 'clout',
