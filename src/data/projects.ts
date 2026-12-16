@@ -566,6 +566,7 @@ export const projects: Project[] = [
       {
         images: [
           '/projects/baton/01.jpg',
+          '/projects/baton/07.jpg',
           '/projects/baton/02.jpg',
           '/projects/baton/03.jpg',
           '/projects/baton/04.jpg',
