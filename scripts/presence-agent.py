@@ -105,8 +105,10 @@ def collect():
                     detail = m.group(1).strip().lstrip("*").strip()
                     break
             elif kind == "claude":
-                if t and t.strip().lower() != "claude":
-                    detail = t.strip()
+                # window title is "<chat name> - Claude"; keep just the chat name
+                name = re.sub(r"\s*[-\u2013\u2014]\s*Claude\s*$", "", t or "").strip()
+                if name and name.lower() != "claude":
+                    detail = name
                     break
 
         prev = found.get(kind)

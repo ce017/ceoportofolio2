@@ -29,7 +29,7 @@ function spotifyToActivity(s: LanyardSpotify | null): Activity | null {
     key: 'spotify',
     kind: 'spotify',
     title: 'Listening to Spotify',
-    detail: `${s.song} — ${artist}`,
+    detail: `${s.song} · ${artist}`,
     since: s.timestamps?.start,
     until: s.timestamps?.end,
     imageUrl: s.album_art_url ?? undefined,

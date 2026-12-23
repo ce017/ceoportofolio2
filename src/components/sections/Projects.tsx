@@ -6,6 +6,7 @@ import { useGSAP } from '@gsap/react'
 import { gsap } from '@/lib/gsap'
 import BlurText from '@/components/reactbits/BlurText/BlurText'
 import { projects, PURCHASE_CONTACT } from '@/data/projects'
+import { groupId } from '@/components/CategoryNav'
 
 interface LightboxState {
   projectIdx: number
@@ -48,6 +49,7 @@ function GalleryVideo({ src }: { src: string }) {
 export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null)
   const [lightbox, setLightbox] = useState<LightboxState | null>(null)
+  const [zoomed, setZoomed] = useState(false)
 
   useGSAP(() => {
     // Per-image scroll trigger
@@ -81,6 +83,7 @@ export default function Projects() {
     const allImages = projects[lightbox.projectIdx].subsections.flatMap((s) => s.images)
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setLightbox(null)
+      if (e.key === 'z' || e.key === 'Z') setZoomed((z) => !z)
       if (e.key === 'ArrowRight' && lightbox.imageIdx < allImages.length - 1) {
         setLightbox({ ...lightbox, imageIdx: lightbox.imageIdx + 1 })
       }
@@ -95,6 +98,8 @@ export default function Projects() {
       document.body.style.overflow = ''
     }
   }, [lightbox])
+
+  useEffect(() => { setZoomed(false) }, [lightbox?.projectIdx, lightbox?.imageIdx, lightbox === null])
 
   const lightboxImages = lightbox ? projects[lightbox.projectIdx].subsections.flatMap((s) => s.images) : []
 
@@ -123,13 +128,13 @@ export default function Projects() {
             )
 
             // A heading goes above the first project of each group.
-            const group = project.group ?? 'Roblox'
-            const startsGroup = pIdx === 0 || group !== (projects[pIdx - 1].group ?? 'Roblox')
+            const group = project.group ?? 'Roblox Games/Builds'
+            const startsGroup = pIdx === 0 || group !== (projects[pIdx - 1].group ?? 'Roblox Games/Builds')
 
             return (
               <div key={project.id}>
                 {startsGroup && (
-                  <div className="group-header" style={{
+                  <div id={groupId(group)} className="group-header" style={{
                     display: 'flex', alignItems: 'center', gap: '16px',
                     marginTop: pIdx === 0 ? 0 : '40px', marginBottom: '48px',
                   }}>
@@ -237,7 +242,7 @@ export default function Projects() {
                       }}>
                         <span style={{ color: '#666', flexShrink: 0 }}>ⓘ</span>
                         <span>
-                          Want it? DM me on Discord —{' '}
+                          Want it? DM me on Discord -{' '}
                           <a
                             href={PURCHASE_CONTACT.discordUser}
                             target="_blank"
@@ -377,24 +382,49 @@ export default function Projects() {
                 {projects[lightbox.projectIdx].title}
               </h4>
               <p style={{ color: '#666', fontSize: '12px', marginTop: '2px' }}>
-                {lightbox.imageIdx + 1} / {lightboxImages.length} — use ← → or Escape
+                {lightbox.imageIdx + 1} / {lightboxImages.length} · arrows to move, Z to zoom, Escape to close
               </p>
             </div>
-            <button
-              onClick={() => setLightbox(null)}
-              style={{
-                background: 'none', border: 'none', color: '#888',
-                fontSize: '20px', cursor: 'pointer', padding: '6px 10px',
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = '#fff')}
-              onMouseLeave={(e) => (e.currentTarget.style.color = '#888')}
-            >
-              ✕
-            </button>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              {!isVideo(lightboxImages[lightbox.imageIdx]) && (
+                <button
+                  onClick={() => setZoomed((z) => !z)}
+                  title={zoomed ? 'Zoom out' : 'Zoom in'}
+                  aria-pressed={zoomed}
+                  style={{
+                    display: 'flex', alignItems: 'center', gap: '7px',
+                    background: zoomed ? 'rgba(255,255,255,0.14)' : 'rgba(255,255,255,0.06)',
+                    border: `1px solid ${zoomed ? '#4a4a4a' : '#2a2a2a'}`,
+                    color: zoomed ? '#fff' : '#bbb',
+                    fontSize: '11px', letterSpacing: '0.08em',
+                    padding: '7px 12px', cursor: 'pointer', borderRadius: '4px',
+                  }}
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <circle cx="10.5" cy="10.5" r="6.5" />
+                    <path d="M15.5 15.5L21 21" strokeLinecap="round" />
+                    <path d="M10.5 7.5v6M7.5 10.5h6" strokeLinecap="round" opacity={zoomed ? 0 : 1} />
+                    <path d="M7.5 10.5h6" strokeLinecap="round" opacity={zoomed ? 1 : 0} />
+                  </svg>
+                  {zoomed ? 'Zoom out' : 'Zoom in'}
+                </button>
+              )}
+              <button
+                onClick={() => setLightbox(null)}
+                style={{
+                  background: 'none', border: 'none', color: '#888',
+                  fontSize: '20px', cursor: 'pointer', padding: '6px 10px',
+                }}
+                onMouseEnter={(e) => (e.currentTarget.style.color = '#fff')}
+                onMouseLeave={(e) => (e.currentTarget.style.color = '#888')}
+              >
+                ✕
+              </button>
+            </div>
           </div>
 
           <div
-            onClick={(e) => e.stopPropagation()}
+            onClick={(e) => { if (e.target === e.currentTarget) setLightbox(null) }}
             style={{
               flex: 1, position: 'relative',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
@@ -414,7 +444,11 @@ export default function Projects() {
                 ←
               </button>
             )}
-            <div style={{ position: 'relative', width: '100%', height: '100%', maxWidth: '1100px' }}>
+            <div style={{
+              position: 'relative', width: '100%', height: '100%',
+              maxWidth: zoomed ? 'none' : '1100px',
+              overflow: zoomed ? 'auto' : 'visible',
+            }}>
               {isVideo(lightboxImages[lightbox.imageIdx]) ? (
                 <video
                   key={lightboxImages[lightbox.imageIdx]}
@@ -428,15 +462,27 @@ export default function Projects() {
                   style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain' }}
                 />
               ) : (
-                <Image
-                  key={lightboxImages[lightbox.imageIdx]}
-                  src={lightboxImages[lightbox.imageIdx]}
-                  alt="enlarged"
-                  fill
-                  style={{ objectFit: 'contain' }}
-                  sizes="1100px"
-                  unoptimized
-                />
+                zoomed ? (
+                  /* eslint-disable-next-line @next/next/no-img-element */
+                  <img
+                    key={lightboxImages[lightbox.imageIdx]}
+                    src={lightboxImages[lightbox.imageIdx]}
+                    alt="enlarged"
+                    onClick={() => setZoomed(false)}
+                    style={{ display: 'block', width: 'auto', minWidth: '100%', maxWidth: 'none', cursor: 'zoom-out' }}
+                  />
+                ) : (
+                  <Image
+                    key={lightboxImages[lightbox.imageIdx]}
+                    src={lightboxImages[lightbox.imageIdx]}
+                    alt="enlarged"
+                    fill
+                    onClick={() => setZoomed(true)}
+                    style={{ objectFit: 'contain', cursor: 'zoom-in' }}
+                    sizes="1100px"
+                    unoptimized
+                  />
+                )
               )}
             </div>
             {lightbox.imageIdx < lightboxImages.length - 1 && (

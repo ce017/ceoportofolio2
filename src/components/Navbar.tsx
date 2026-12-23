@@ -20,7 +20,7 @@ export default function Navbar() {
     const target = document.getElementById(id)
     if (!target) return
 
-    // 1. Button click feedback — quick pop + color flash
+    // 1. Button click feedback, quick pop + color flash
     gsap.fromTo(
       btn,
       { scale: 1, color: '#ffffff' },
@@ -59,7 +59,7 @@ export default function Navbar() {
       )
     }
 
-    // 3. Smooth scroll via Lenis (native scrollIntoView jumps instantly — Lenis doesn't intercept it)
+    // 3. Smooth scroll via Lenis (native scrollIntoView jumps instantly, Lenis doesn't intercept it)
     const lenis = window.__lenis
     if (lenis) {
       lenis.scrollTo(target, { duration: 2.6, easing: (t: number) => 1 - Math.pow(1 - t, 4) })
@@ -150,7 +150,7 @@ export default function Navbar() {
           17
         </span>
         <div className="nav-links" style={{ display: 'flex', gap: '32px', minWidth: 0 }}>
-          {['about', 'projects', 'experiences', 'awards', 'contact'].map((id) => (
+          {['about', 'projects', 'reviews', 'contact'].map((id) => (
             <button
               key={id}
               onClick={(e) => handleNavClick(e, id)}

@@ -11,8 +11,8 @@ export const experiences: Experience[] = [
   {
     id: 'usaf',
     title: "bbbvvvvvvi's USAF",
-    dateRange: '2023 — present',
-    description: 'Served across every major command level — now Commander in Chief of the entire group. Alongside command I run the development side, most recently leading the V4 rebuild of the main base game and the MilNet recruiting game.',
+    dateRange: '2023, present',
+    description: 'Served across every major command level, now Commander in Chief of the entire group. Alongside command I run the development side, most recently leading the V4 rebuild of the main base game and the MilNet recruiting game.',
     roles: [
       {
         group: 'Department of War',
@@ -50,7 +50,7 @@ export const experiences: Experience[] = [
   {
     id: 'usar',
     title: "Zanance's USAR",
-    dateRange: '2022 — 2023',
+    dateRange: '2022, 2023',
     description: 'High-ranking staff member across multiple divisions of one of the largest US Army communities on Roblox (56k Discord members).',
     roles: [
       {
@@ -83,7 +83,7 @@ export const experiences: Experience[] = [
   {
     id: 'us-armed-forces',
     title: "Liam Born's US Armed Forces",
-    dateRange: '2022 — 2023',
+    dateRange: '2022, 2023',
     description: 'Senior command role spanning both the Navy and Army branches of the group, alongside builder and developer responsibilities.',
     roles: [
       {
@@ -102,7 +102,7 @@ export const experiences: Experience[] = [
   {
     id: 'german-army',
     title: "FuFu's German Army",
-    dateRange: '2021 — 2022',
+    dateRange: '2021, 2022',
     description: 'Rose to 2nd in command of the entire group through the Special Forces Command branch.',
     roles: [
       {
@@ -119,18 +119,18 @@ export const experiences: Experience[] = [
   {
     id: 'community-management',
     title: 'Community Management',
-    dateRange: '2020 — present',
+    dateRange: '2020, present',
     description: 'High-ranking staff across 10+ large Roblox communities (1.5k–56k active members) spanning RP games, armies, studios, and hangouts.',
     roles: [
       {
         group: 'Notable roles',
         items: [
-          'Head of Staff — Greater City RP (ER:LC) — 18k Discord members',
-          'Community Manager — Black City RP (ER:LC) — 8k Discord members',
-          'Admin — The Hourse (Roblox game) — 12k Discord members',
-          'Head of In-Game Moderation — Various Hood Games (1.5k active players)',
-          'Former Owner — ER:LC RP community (closed after 1 year) — 2.5k members',
-          'Former Owner — Italian Army game — 700 members',
+          'Head of Staff, Greater City RP (ER:LC), 18k Discord members',
+          'Community Manager, Black City RP (ER:LC), 8k Discord members',
+          'Admin, The Hourse (Roblox game), 12k Discord members',
+          'Head of In-Game Moderation, Various Hood Games (1.5k active players)',
+          'Former Owner, ER:LC RP community (closed after 1 year), 2.5k members',
+          'Former Owner, Italian Army game, 700 members',
         ],
       },
     ],

@@ -38,7 +38,7 @@ export interface Activity {
   kind: ActivityKind
   /** Top line, e.g. "Listening to Spotify" */
   title: string
-  /** Main detail, e.g. "Song — Artist" or the Studio place name */
+  /** Main detail, e.g. "Song, Artist" or the Studio place name */
   detail?: string
   /** Optional third line */
   sub?: string
@@ -46,7 +46,7 @@ export interface Activity {
   since?: number
   /** Point-in-time event (a push) rather than something ongoing: renders "3h ago". */
   ago?: boolean
-  /** Epoch ms it ends (Spotify) — drives the progress bar */
+  /** Epoch ms it ends (Spotify), drives the progress bar */
   until?: number
   imageUrl?: string
   href?: string

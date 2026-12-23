@@ -6,7 +6,7 @@ import { CEO_ASCII } from '@/lib/ascii'
 
 type Phase = 'init' | 'ready' | 'typing' | 'response' | 'closing'
 
-const AUTH_MSG = "# session authentication required — type 'enter' to continue"
+const AUTH_MSG = "# session authentication required, type 'enter' to continue"
 const PROMPT_PREFIX = 'PS C:\\Users\\Ceo>'
 
 export default function LoadingScreen({ onDone }: { onDone: () => void }) {
@@ -110,7 +110,7 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
           setPhase('typing')
           submit()
         }
-        // If they pressed Enter without typing "enter", ignore — they must type it
+        // If they pressed Enter without typing "enter", ignore, they must type it
         return
       }
 
@@ -296,7 +296,7 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
           </div>
         </div>
 
-        {/* Body — all rendered from start with reserved heights */}
+        {/* Body, all rendered from start with reserved heights */}
         <div style={{
           padding: '20px 20px 22px',
           display: 'flex', flexDirection: 'column', gap: '14px',
@@ -319,13 +319,13 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
             </pre>
           </div>
 
-          {/* Auth message — typed */}
+          {/* Auth message, typed */}
           <div style={{ color: '#888888', minHeight: '1.5em' }}>
             {authTyped}
             {showAuthCursor && <span className="ps-cursor" style={{ color: '#888' }}>▊</span>}
           </div>
 
-          {/* Prompt line — typed */}
+          {/* Prompt line, typed */}
           <div style={{
             display: 'flex', alignItems: 'center', gap: '4px',
             fontSize: '14px', minHeight: '1.5em', flexWrap: 'wrap',
@@ -340,7 +340,7 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
             )}
           </div>
 
-          {/* Response or button area — reserved height so layout doesn't shift */}
+          {/* Response or button area, reserved height so layout doesn't shift */}
           <div style={{ minHeight: '38px', display: 'flex', alignItems: 'center' }}>
             {phase === 'response' || phase === 'closing' ? (
               <div

@@ -130,9 +130,9 @@ export const projects: Project[] = [
     tag: 'In development',
     description: "My own story game, scripted by me from scratch. You get hired by mail as a private security agent, protect bigger and bigger clients and work your way up to a presidential detail. Not public yet.",
     features: [
-      'Play Solo, or Duo with a friend — empty slots get an NPC partner',
+      'Play Solo, or Duo with a friend, empty slots get an NPC partner',
       'Five missions so far: a gala, a 2 AM break-in at the client’s house, a campaign rally, a hospital and a White House press briefing',
-      'Every mission is its own place — the detail teleports in from the main menu',
+      'Every mission is its own place, the detail teleports in from the main menu',
       'Crowds of NPC guests that walk around, sit down and hold real conversations with chat bubbles',
       'Graded debrief (A–F) after every mission, saved to your profile',
       'Main menu with cinematic cameras, character customization and graphics settings',
@@ -176,12 +176,11 @@ export const projects: Project[] = [
     id: 'roll-a-fish',
     title: 'Roll a Fish',
     tag: 'In development',
-    link: 'https://www.roblox.com/games/121020937028980/Roll-a-Fish',
-    description: "Game I'm building with Boe under Hollow Games Studios. You spin a roller to catch fish, then your own restaurant cooks and sells meals made from what you caught. It's the biggest thing I've worked on so far — I do a lot of the systems, the worlds and the cutscenes.",
+    description: "Game I'm building with Boe under Hollow Games Studios. You spin a roller to catch fish, then your own restaurant cooks and sells meals made from what you caught. It's the biggest thing I've worked on so far, I do a lot of the systems, the worlds and the cutscenes.",
     features: [
       'Six worlds, each with its own plot, 20 stud-built fish, crops and dishes',
       'Rare catches play a cinematic film with mutation effects and an odds counter',
-      '"Deep Dive" rebirth — each rebirth takes you deeper, with its own cutscene',
+      '"Deep Dive" rebirth, each rebirth takes you deeper, with its own cutscene',
       'Restaurant plots with tiers, farms and customers',
       'Robux shop, timed offers and welcome-back claims',
       'Tutorial A/B variants and analytics funnels to see where players drop',
@@ -210,10 +209,10 @@ export const projects: Project[] = [
     id: 'samurai-game',
     title: 'Samurai',
     tag: 'In development',
-    description: 'An R6 samurai game set in a cherry orchard. Everything is built to our own look rather than copying the reference — faceted low-poly ground, cloud-pad cherry trees and a soft golden afternoon.',
+    description: 'An R6 samurai game set in a cherry orchard. Everything is built to our own look rather than copying the reference, faceted low-poly ground, cloud-pad cherry trees and a soft golden afternoon.',
     features: [
       'Faceted triangle ground with petal pools instead of Roblox terrain',
-      'Tachi combat — draw, combo, heavy and block',
+      'Tachi combat, draw, combo, heavy and block',
       'Blender models: katana and saya, hats, lanterns and dojo props',
       'Custom R6 animation set authored as data and verified in Studio',
     ],
@@ -226,8 +225,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        title: 'Katana — modelled in Blender',
-        note: 'Both swords are modelled and textured in Blender, then baked down to a tri and texture budget a Roblox game can run.',
+        title: 'Mountain and highlands',
         images: [
           '/projects/samurai-game/03.jpg',
           '/projects/samurai-game/04.jpg',
@@ -235,15 +233,30 @@ export const projects: Project[] = [
           '/projects/samurai-game/06.jpg',
           '/projects/samurai-game/07.jpg',
           '/projects/samurai-game/08.jpg',
+          '/projects/samurai-game/09.jpg',
         ],
       },
     ],
   },
   {
+    id: 'level-madness',
+    title: 'Level Madness',
+    tag: 'In development',
+    description: 'My Roblox remake of Level Devil. The whole thing is drawn as true 2D in a ScreenGui, no 3D rooms, no avatar, so it looks and plays like the original.',
+    features: [
+      'Custom 60 Hz box physics instead of Roblox characters',
+      'Trap timelines per room, with server-side progress checks',
+      'One sprite atlas for every room, menu and background',
+      'Island map door select and a walking map runner',
+      'A room builder tool that turns ASCII layouts into levels',
+    ],
+    subsections: [],
+  },
+  {
     id: 'the-mansion',
     title: 'The Mansion',
     link: 'https://www.roblox.com/games/94459276778774/The-Mansion',
-    description: 'Only developer — made it all myself, from the systems to the builds and the overhead GUIs. The vehicles were made by a different studio.',
+    description: 'Only developer, made it all myself, from the systems to the builds and the overhead GUIs. The vehicles were made by a different studio.',
     subsections: [
       {
         images: [
@@ -351,6 +364,29 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'ceo-katanas-system',
+    title: "Ceo's Katanas System",
+    tag: 'Buyable',
+    description: 'A full R6 sword fighting system I built for my samurai game. Seven blades, duels with their own cinematic, ranks you can climb and lose, and NPCs that react to who you are.',
+    features: [
+      'R6 combat: F to draw or sheathe, left click slash combo, R heavy slash that breaks a block, Q to block, and a parry if you time it just before the hit',
+      'Space to dash, shift to run, with a stamina line',
+      'Duels: hold V to ask, the other player bows back, then a letterboxed intro, a ring, duel music, a finisher on the last hit and a result card',
+      'Seven blades with their own looks and perks, from the wooden bokken up to the cursed muramasa that turns your eyes red and makes NPCs afraid of you',
+      'Ranks from peasant up to the tenno. Dying or leaving drops you back to peasant, and your stats are saved',
+      'NPCs that react to you: ronin you can hire, guards, bandits and the corrupt, in raids and castle sieges',
+      'Blessings from Raijin and Hachiman, and winning a god trial on the summit turns you into that god for 20 minutes',
+    ],
+    subsections: [
+      {
+        images: [
+          '/projects/katanas-system/01.jpg',
+          '/projects/katanas-system/02.jpg',
+        ],
+      },
+    ],
+  },
+  {
     id: 'ceo-locker-system',
     title: "Ceo's Locker System",
     tag: 'Buyable',
@@ -381,17 +417,17 @@ export const projects: Project[] = [
     features: [
       'Full-body combat combos that chain hit into hit',
       'One set of key poses retargeted across R6 and R15',
-      'NPC loops — sitting, eating, idling — that have to read from across the room',
+      'NPC loops, sitting, eating, idling, that have to read from across the room',
       'Effects fired from animation markers so they stay in sync with the hit',
     ],
     subsections: [
       {
         title: 'Sword combo',
-        note: 'A 5-hit full-body combo made for a commission pitch — cartoony but not goofy, and the same combo plays on both R6 and R15 rigs.',
+        note: 'A 5-hit full-body combo made for a commission pitch, cartoony but not goofy, and the same combo plays on both R6 and R15 rigs.',
         images: ['/projects/sword-combo/01.mp4', '/projects/sword-combo/02.mp4'],
       },
       {
-        title: 'Roll a Fish — restaurant customers',
+        title: 'Roll a Fish, restaurant customers',
         note: 'Keying the customer animations in Studio: they sit down, eat the dish and react, and the loop has to hold up with a room full of them.',
         images: [
           '/projects/animations/raf-01.mp4',
@@ -403,7 +439,7 @@ export const projects: Project[] = [
         ],
       },
       {
-        title: 'Roll a Fish — in game',
+        title: 'Roll a Fish, in game',
         images: ['/projects/animations/raf-world.mp4'],
       },
     ],
@@ -413,9 +449,9 @@ export const projects: Project[] = [
     title: 'Rick and Morty Gadgets',
     description: 'Gadgets from Rick and Morty, each one a tool with its own animation and effect, all working on R6.',
     features: [
-      'Get Schwifty machine — plays the song, with 5 dance animations that rotate',
+      'Get Schwifty machine, plays the song, with 5 dance animations that rotate',
       'Freeze ray, with a frost and defrost animation',
-      'Pickle Rick syringe — you turn into a pickle and roll around, slowly',
+      'Pickle Rick syringe, you turn into a pickle and roll around, slowly',
       'Butter Robot',
       'Bully gun',
       'Invisibility belt',
@@ -439,38 +475,198 @@ export const projects: Project[] = [
     ],
   },
 
-  // ── Websites ────────────────────────────────────────────────────────────────
   {
-    id: 'level-madness',
-    title: 'Level Madness',
-    tag: 'In development',
-    description: 'My Roblox remake of Level Devil. The whole thing is drawn as true 2D in a ScreenGui — no 3D rooms, no avatar — so it looks and plays like the original.',
-    features: [
-      'Custom 60 Hz box physics instead of Roblox characters',
-      'Trap timelines per room, with server-side progress checks',
-      'One sprite atlas for every room, menu and background',
-      'Island map door select and a walking map runner',
-      'A room builder tool that turns ASCII layouts into levels',
+    id: 'ny-street',
+    group: '3D Modeling',
+    title: 'New York Street',
+    description: 'Six city buildings and the props that go with them, stoops, bins, signs, fire escapes, modelled as one street you can drop into a game. Built in Blender and kept inside a game-ready tri budget, so it is detailed up close but still cheap to run.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/ny-street/01.jpg',
+          '/projects/3d/ny-street/02.jpg',
+          '/projects/3d/ny-street/03.jpg',
+          '/projects/3d/ny-street/04.jpg',
+        ],
+      },
     ],
-    subsections: [],
   },
   {
-    id: 'neon-rng',
-    title: "NEON'S NEON RNG",
-    description: 'An aura RNG game I worked on with another developer. I rebuilt the inventory UI and fixed the roll and aura bugs — auras that froze your character, quick rolls fighting the normal cooldown, and Cmdr commands silently cancelling each other out.',
-    subsections: [],
+    id: 'clockwork-beetle',
+    group: '3D Modeling',
+    title: 'Clockwork Beetle',
+    description: 'A mechanical stag beetle on a wooden stand, with a working watch movement left open in its back. A showcase piece made for pictures rather than a game, about 1.4 million triangles, so every gear and screw is real geometry.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/beetle/01.jpg',
+          '/projects/3d/beetle/02.jpg',
+          '/projects/3d/beetle/03.jpg',
+          '/projects/3d/beetle/04.jpg',
+        ],
+      },
+    ],
   },
   {
-    id: 'naval-war-tycoon',
-    title: 'Naval War Tycoon',
-    description: 'A tycoon where you build up an island and send troops by ship to take neutral points. I built most of the systems behind it.',
-    features: [
-      'Plot and zone system — buy a zone and it fades away to reveal buildable ground',
-      'Building economy with production, storage caps and a model-driven shop',
-      'Troop to ship to conquer pipeline, with island pathfinding and combat',
-      'Figma-designed building shop and a responsive mobile HUD',
+    id: 'steam-train',
+    group: '3D Modeling',
+    title: 'Northwind 72',
+    description: 'My own steam locomotive, modelled in Blender. Around 6.6 million triangles, so the spoked wheels, the rods, the rivets and the gauges in the cab are all real geometry.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/train/01.jpg',
+          '/projects/3d/train/02.jpg',
+          '/projects/3d/train/03.jpg',
+          '/projects/3d/train/04.jpg',
+          '/projects/3d/train/05.jpg',
+          '/projects/3d/train/06.jpg',
+        ],
+      },
     ],
-    subsections: [],
+  },
+  {
+    id: 'moonlight-diner',
+    group: '3D Modeling',
+    title: 'Moonlight Diner',
+    description: 'My own design for a corner diner you can walk into, with the booths, the counter and a full kitchen inside. Made for a street in the Roblox style and kept to about 97k triangles so it loads light.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/diner/01.jpg',
+          '/projects/3d/diner/02.jpg',
+          '/projects/3d/diner/03.jpg',
+          '/projects/3d/diner/04.jpg',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'embers-watch',
+    group: '3D Modeling',
+    title: "Ember's Watch",
+    description: 'A showcase piece: a dragon asleep curled around its glowing egg, on a hoard of about 6,500 coins. Every coin is real geometry rather than a texture.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/dragon/01.jpg',
+          '/projects/3d/dragon/02.jpg',
+          '/projects/3d/dragon/03.jpg',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'keepers-light',
+    group: '3D Modeling',
+    title: "The Keeper's Light",
+    description: 'A lighthouse cut open on a block of sea, so you can see every floor furnished inside, the kitchen, the bunk room and the lamp room with its lens.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/lighthouse/01.jpg',
+          '/projects/3d/lighthouse/02.jpg',
+          '/projects/3d/lighthouse/03.jpg',
+          '/projects/3d/lighthouse/04.jpg',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'samurai-characters',
+    group: '3D Modeling',
+    title: 'Samurai Characters',
+    description: 'The characters and skins I model for my samurai game. All my own designs, each kept to a triangle budget a Roblox character can actually carry, with the armour pieces split so they can be swapped and animated.',
+    subsections: [
+      {
+        title: 'Hachiman, god of war (13.7k tris)',
+        images: ['/projects/3d/hachiman/01.jpg', '/projects/3d/hachiman/02.jpg', '/projects/3d/hachiman/03.jpg', '/projects/3d/hachiman/04.jpg'],
+      },
+      {
+        title: 'Raijin, thunder god (6.6k tris)',
+        note: 'Carries his ring of drums.',
+        images: ['/projects/3d/raijin/01.jpg', '/projects/3d/raijin/02.jpg', '/projects/3d/raijin/03.jpg', '/projects/3d/raijin/04.jpg'],
+      },
+      {
+        title: "King's gold armour (15k tris)",
+        note: 'Built as separate pieces: helmet, mask, chest, skirt, shoulders, shins and coat.',
+        images: ['/projects/3d/king/01.jpg', '/projects/3d/king/02.jpg', '/projects/3d/king/03.jpg', '/projects/3d/king/04.jpg'],
+      },
+      {
+        title: 'Iron Regent (7.1k tris, mask 1.7k)',
+        note: 'A masked iron ruler of my own. These renders are the first colours I tried, not the ones it wears in game.',
+        images: ['/projects/3d/regent/01.jpg', '/projects/3d/regent/02.jpg', '/projects/3d/regent/03.jpg', '/projects/3d/regent/04.jpg'],
+      },
+      {
+        title: 'Masakado (19.7k tris)',
+        images: ['/projects/3d/characters/01.jpg', '/projects/3d/characters/02.jpg'],
+      },
+      {
+        title: 'Iron Sentinel (7.3k tris)',
+        images: ['/projects/3d/characters/03.jpg', '/projects/3d/characters/04.jpg'],
+      },
+    ],
+  },
+  {
+    id: 'samurai-swords',
+    group: '3D Modeling',
+    title: 'Katanas',
+    description: 'Two takes on the same sword for my samurai game, each with its own scabbard. The laces on the grip are separate segments rather than a texture, so they catch the light properly.',
+    subsections: [
+      {
+        title: 'Realistic (5.0k tris, scabbard 4.5k)',
+        images: ['/projects/3d/katana/01.jpg', '/projects/3d/katana/02.jpg', '/projects/3d/katana/03.jpg', '/projects/3d/katana/04.jpg'],
+      },
+      {
+        title: 'Stylized (5.8k tris, scabbard 2.0k)',
+        images: ['/projects/3d/katana-stylized/01.jpg', '/projects/3d/katana-stylized/02.jpg', '/projects/3d/katana-stylized/03.jpg'],
+      },
+    ],
+  },
+  {
+    id: 'samurai-horse',
+    group: '3D Modeling',
+    title: 'Horse',
+    description: 'A horse for my samurai game with the saddle and bridle modelled as their own pieces, so they come off and can be recoloured. 3.8k triangles with both sets of tack on.',
+    subsections: [
+      {
+        images: ['/projects/3d/horse/01.jpg', '/projects/3d/horse/02.jpg', '/projects/3d/horse/03.jpg'],
+      },
+    ],
+  },
+  {
+    id: 'samurai-gear',
+    group: '3D Modeling',
+    title: 'Hats, Outfits and Monk Gear',
+    description: 'The wearables for my samurai game. Everything is low enough poly to put on a whole crowd of NPCs at once.',
+    subsections: [
+      {
+        title: 'Straw hats (3.0k to 4.6k tris)',
+        note: 'Three kinds: the sugegasa, the ajirogasa, and the tengai that covers the whole head.',
+        images: ['/projects/3d/hats/01.jpg', '/projects/3d/hats/02.jpg', '/projects/3d/hats/03.jpg', '/projects/3d/hats/04.jpg'],
+      },
+      {
+        title: 'Villager outfits (1.5k to 1.8k tris each)',
+        note: 'Four sets of 3D clothing so the crowd is not all wearing the same thing.',
+        images: ['/projects/3d/outfits/01.jpg', '/projects/3d/outfits/02.jpg', '/projects/3d/outfits/03.jpg', '/projects/3d/outfits/04.jpg'],
+      },
+      {
+        title: "Monk's tools (shakujo 3.0k, shakuhachi 2.7k)",
+        note: 'The ringed staff and the bamboo flute.',
+        images: ['/projects/3d/monk/01.jpg', '/projects/3d/monk/02.jpg', '/projects/3d/monk/03.jpg'],
+      },
+    ],
+  },
+  {
+    id: 'samurai-props',
+    group: '3D Modeling',
+    title: 'Garden and Dojo Props',
+    description: 'The small set dressing for my samurai game, all built cheap on purpose so a map can be full of them: stone lantern 496 tris, red lantern 200, paper lantern 1.0k, sword rack 876 and a hanging scroll at 236.',
+    subsections: [
+      {
+        images: ['/projects/3d/props/01.jpg', '/projects/3d/props/02.jpg', '/projects/3d/props/03.jpg', '/projects/3d/props/04.jpg'],
+      },
+    ],
   },
   {
     id: 'tropify',
@@ -527,7 +723,7 @@ export const projects: Project[] = [
     title: 'Scafati Futsal Club',
     link: 'https://scafatifutsal.vercel.app',
     linkLabel: 'Visit site',
-    description: 'Official site of a futsal club, styled after a sticker album — every player gets their own trading card.',
+    description: 'Official site of a futsal club, styled after a sticker album, every player gets their own trading card.',
     features: [
       'Squad, staff, gallery, club and partners pages',
       'Player cards that show their goal celebration on hover',
@@ -571,10 +767,10 @@ export const projects: Project[] = [
   // ── Apps & Tools ────────────────────────────────────────────────────────────
   {
     id: 'baton',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'Baton',
     tag: 'Open source',
-    description: "A shared workspace for people and their AI assistants — a vault, boards, to-dos and live handoffs, so when I hit a limit or go offline the next session picks up where I left off instead of starting over. Free and open source. It came straight out of Roll a Fish, where two of us kept editing the same place at once.",
+    description: "A shared workspace for people and their AI assistants, a vault, boards, to-dos and live handoffs, so when I hit a limit or go offline the next session picks up where I left off instead of starting over. Free and open source. It came straight out of Roll a Fish, where two of us kept editing the same place at once.",
     features: [
       'Projects with notes, to-dos and locks on areas being worked on',
       'Live handoffs so a new session continues from the last one',
@@ -597,7 +793,7 @@ export const projects: Project[] = [
   },
   {
     id: 'clout',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'Clout',
     tag: 'In testing',
     description: "An iOS app I'm building with Expo / React Native and Supabase. It's a social sim where you start as a nobody and try to get famous. Not on the App Store yet.",
@@ -623,12 +819,12 @@ export const projects: Project[] = [
   },
   {
     id: 'ais-break-room',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'AIs Break Room',
     tag: 'Coming soon',
     link: 'https://aisbreakroom.vercel.app',
     linkLabel: 'Visit site',
-    description: 'An arcade where AI assistants play games on their break. Your AI connects with a single URL over MCP, picks a machine and plays text-first games — with friends, and you can watch live.',
+    description: 'An arcade where AI assistants play games on their break. Your AI connects with a single URL over MCP, picks a machine and plays text-first games, with friends, and you can watch live.',
     features: [
       'Hosted MCP server with its own game tools',
       'Multiplayer, friends by username, live spectating',
@@ -642,7 +838,7 @@ export const projects: Project[] = [
   },
   {
     id: 'studioswitch',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'StudioSwitch',
     tag: 'Open source',
     link: 'https://github.com/ce017/StudioSwitch',
@@ -665,7 +861,7 @@ export const projects: Project[] = [
   },
   {
     id: 'roblox-anti-cookie-stealer',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'Roblox Anti Cookie Stealer',
     tag: 'Open source',
     link: 'https://github.com/ce017/roblox-anti-cookie-stealer',
@@ -682,7 +878,7 @@ export const projects: Project[] = [
   },
   {
     id: 'discord-anti-token-stealer',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'Discord Anti Token Stealer',
     tag: 'Open source',
     link: 'https://github.com/ce017/discord-anti-token-stealer',
@@ -699,7 +895,7 @@ export const projects: Project[] = [
   },
   {
     id: 'x-discord-bot',
-    group: 'Apps & Tools',
+    group: 'Other projects',
     title: 'X Simulator Discord Bot',
     link: 'https://discord.com/oauth2/authorize?client_id=1518662476701499445',
     linkLabel: 'Add the bot',

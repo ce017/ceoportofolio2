@@ -102,10 +102,10 @@ export default function About() {
               I&apos;ve built leadership, communication, collaboration, and teamwork skills from courses I took at a research center in Northern Italy. Working on group projects helped me learn how to manage tasks, lead, and communicate effectively.
             </p>
             <p style={{ color: '#aaaaaa', fontSize: '14px', lineHeight: 1.8 }}>
-              As a builder, I&apos;ve worked on whole maps for RP groups, army groups, hangout games, and real-life games — specialising in realistic buildings using my own assets. As a graphic artist I&apos;ve made gamepass logos, division logos, restaurant menus, propaganda, and all kinds of graphic design work.
+              As a builder, I&apos;ve worked on whole maps for RP groups, army groups, hangout games, and real-life games, specialising in realistic buildings using my own assets. As a graphic artist I&apos;ve made gamepass logos, division logos, restaurant menus, propaganda, and all kinds of graphic design work.
             </p>
             <p style={{ color: '#aaaaaa', fontSize: '14px', lineHeight: 1.8 }}>
-              More recently I&apos;ve moved further into scripting and software — full game systems in Roblox Studio (including my own story game), real websites built with Next.js and TypeScript, an iOS app, and tools I publish on GitHub. I design, build and deploy all of it myself.
+              More recently I&apos;ve moved further into scripting and software, full game systems in Roblox Studio (including my own story game), real websites built with Next.js and TypeScript, an iOS app, and tools I publish on GitHub. I design, build and deploy all of it myself.
             </p>
             <div style={{ marginTop: '8px', maxWidth: '360px' }}>
               <RobloxProfile />

@@ -36,7 +36,7 @@ export const awards: AwardBranch[] = [
     branch: 'USAF',
     badges: [
       'Pilot Badge',
-      'Aircrew Badge — Officer',
+      'Aircrew Badge (Officer)',
     ],
     ribbons: [
       'Defense Distinguished Service Medal ×2',

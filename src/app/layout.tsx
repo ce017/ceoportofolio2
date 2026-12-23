@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     icon: '/icon.svg',
   },
   openGraph: {
-    title: 'Ceo — Portfolio',
+    title: 'Ceo, Portfolio',
     description: 'Roblox builder, scripter, graphic artist, web/app developer and community manager. 5+ years building large-scale environments and leading military communities.',
     url: 'https://ce-17.vercel.app',
     siteName: 'Ceo',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ceo — Portfolio',
+    title: 'Ceo, Portfolio',
     description: 'Roblox builder, scripter, graphic artist, web/app developer and community manager.',
   },
 }

@@ -79,7 +79,7 @@ export default function Github() {
         </div>
 
         <div ref={contentRef} style={{ maxWidth: '880px', margin: '0 auto' }}>
-          {/* Header row — mirrors the project header treatment */}
+          {/* Header row, mirrors the project header treatment */}
           <div
             className="gh-item"
             style={{
@@ -93,7 +93,7 @@ export default function Github() {
                 @ce017
               </h3>
               <p style={{ color: '#888', fontSize: '13px', marginTop: '6px' }}>
-                My profile README — the contribution graph regenerates itself every day.
+                My profile README, the contribution graph regenerates itself every day.
               </p>
             </div>
             <a
@@ -156,7 +156,7 @@ export default function Github() {
             <img
               className="gh-art"
               src={`${RAW}/info-card.svg`}
-              alt="ce017 — stack, links and highlights"
+              alt="ce017, stack, links and highlights"
               width={480}
               height={468}
               loading="lazy"

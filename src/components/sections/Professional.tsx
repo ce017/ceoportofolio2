@@ -94,7 +94,7 @@ export default function Professional() {
               Community Management & Staff
             </h3>
             <p className="prof-item" style={{ color: '#bbbbbb', fontSize: '14px', lineHeight: 1.75, marginBottom: '20px' }}>
-              I have been high-ranking staff in lots of big communities (1k+ active members) — Roblox RP communities, Roblox armies, developing studios, shops, hangouts, and game communities. Some examples:
+              I have been high-ranking staff in lots of big communities (1k+ active members), Roblox RP communities, Roblox armies, developing studios, shops, hangouts, and game communities. Some examples:
             </p>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px' }}>
               {communityRoles.map((role) => (
