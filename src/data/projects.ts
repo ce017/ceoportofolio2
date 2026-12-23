@@ -492,6 +492,24 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'ny-cars',
+    group: '3D Modeling',
+    title: 'New York Cars',
+    description: 'Three late 70s vehicles for the same street, a city taxi, a deli van and a work pickup. Every door, the trunk and the tailgate swing on their own hinge, the wheels are separate so they can be driven, and each one sits around 29k to 39k triangles. Own designs, no real brands.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/cars/01.jpg',
+          '/projects/3d/cars/02.jpg',
+          '/projects/3d/cars/03.jpg',
+          '/projects/3d/cars/04.jpg',
+          '/projects/3d/cars/05.jpg',
+          '/projects/3d/cars/06.jpg',
+        ],
+      },
+    ],
+  },
+  {
     id: 'clockwork-beetle',
     group: '3D Modeling',
     title: 'Clockwork Beetle',
