@@ -1,6 +1,8 @@
 export interface ProjectSubsection {
   title?: string
   note?: string
+  /** Show these images as uncropped squares instead of cropped 16:9 tiles. */
+  square?: boolean
   images: string[]
 }
 
@@ -741,8 +743,9 @@ export const projects: Project[] = [
       },
       {
         title: 'Game icon',
+        square: true,
         images: [
-          '/projects/gfx/06.jpg',
+          '/projects/gfx/icon.png',
         ],
       },
     ],

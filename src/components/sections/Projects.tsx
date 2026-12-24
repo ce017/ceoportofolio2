@@ -297,7 +297,7 @@ export default function Projects() {
                               onClick={() => setLightbox({ projectIdx: pIdx, imageIdx: flatIdx })}
                               style={{
                                 position: 'relative',
-                                aspectRatio: '16/9',
+                                aspectRatio: sub.square ? '1/1' : '16/9',
                                 overflow: 'hidden',
                                 borderRadius: '6px',
                                 cursor: 'pointer',
@@ -321,7 +321,7 @@ export default function Projects() {
                                   src={img}
                                   alt={`${project.title} ${iIdx + 1}`}
                                   fill
-                                  style={{ objectFit: 'cover' }}
+                                  style={{ objectFit: sub.square ? 'contain' : 'cover' }}
                                   sizes="(max-width: 768px) 100vw, 33vw"
                                   unoptimized
                                   priority={pIdx === 0 && sIdx === 0 && iIdx < 6}
