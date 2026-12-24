@@ -544,6 +544,43 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'rescue-mech',
+    group: '3D Modeling',
+    title: 'Anvil 07',
+    description: 'My own design for a walking rescue machine, modelled and rendered in Blender. Panelled armour with worn paint, a cab you can see into and a cutter arm, set in a rainy night scene. About 410k triangles for the mech and 1.14 million for the whole scene, so it is a showcase piece rather than something for a game.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/mech/01.jpg',
+          '/projects/3d/mech/02.jpg',
+          '/projects/3d/mech/03.jpg',
+          '/projects/3d/mech/04.jpg',
+          '/projects/3d/mech/05.jpg',
+          '/projects/3d/mech/06.jpg',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'fantasy-weapons',
+    group: '3D Modeling',
+    title: 'Fantasy Weapon Set',
+    description: 'Six weapons running from common to legendary, each stood in an arch lit in its own rarity colour. An iron sword, a bearded axe, a frost staff, a moon sabre, a magma axe and a sun greatsword. Own designs, modelled and rendered in Blender, about 1.2 million triangles for the six together.',
+    subsections: [
+      {
+        images: [
+          '/projects/3d/weapons/01.jpg',
+          '/projects/3d/weapons/02.jpg',
+          '/projects/3d/weapons/03.jpg',
+          '/projects/3d/weapons/04.jpg',
+          '/projects/3d/weapons/05.jpg',
+          '/projects/3d/weapons/06.jpg',
+          '/projects/3d/weapons/07.jpg',
+        ],
+      },
+    ],
+  },
+  {
     id: 'moonlight-diner',
     group: '3D Modeling',
     title: 'Moonlight Diner',
