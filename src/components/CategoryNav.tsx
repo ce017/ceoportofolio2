@@ -9,6 +9,7 @@ import { gsap } from '@/lib/gsap'
 export const PROJECT_GROUPS = [
   'Roblox Games/Builds',
   '3D Modeling',
+  'GFX',
   'Websites',
   'Other projects',
 ] as const

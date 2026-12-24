@@ -724,6 +724,30 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'raf-gfx',
+    group: 'GFX',
+    title: 'Roll a Fish Thumbnails and Icon',
+    description: "Thumbnails and the game icon for Roll a Fish. I made the art with an AI image tool (arena.ai), feeding it the game's own fish and roller pictures, then did the text, the fixes and the sizing myself. Thumbnails are 1920x1080, the icon is 512x512.",
+    subsections: [
+      {
+        title: 'Thumbnails',
+        images: [
+          '/projects/gfx/01.jpg',
+          '/projects/gfx/02.jpg',
+          '/projects/gfx/03.jpg',
+          '/projects/gfx/04.jpg',
+          '/projects/gfx/05.jpg',
+        ],
+      },
+      {
+        title: 'Game icon',
+        images: [
+          '/projects/gfx/06.jpg',
+        ],
+      },
+    ],
+  },
+  {
     id: 'tropify',
     group: 'Websites',
     title: 'Tropify Events',
