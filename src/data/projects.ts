@@ -739,6 +739,13 @@ export const projects: Project[] = [
           '/projects/gfx/03.jpg',
           '/projects/gfx/04.jpg',
           '/projects/gfx/05.jpg',
+          '/projects/gfx/06.jpg',
+          '/projects/gfx/07.jpg',
+          '/projects/gfx/08.jpg',
+          '/projects/gfx/09.jpg',
+          '/projects/gfx/10.jpg',
+          '/projects/gfx/11.jpg',
+          '/projects/gfx/12.jpg',
         ],
       },
       {
