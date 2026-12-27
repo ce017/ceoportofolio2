@@ -729,7 +729,7 @@ export const projects: Project[] = [
     id: 'raf-gfx',
     group: 'GFX',
     title: 'Roll a Fish Thumbnails and Icon',
-    description: "Thumbnails and the game icon for Roll a Fish. I made the art with an AI image tool (arena.ai), feeding it the game's own fish and roller pictures, then did the text, the fixes and the sizing myself. Thumbnails are 1920x1080, the icon is 512x512.",
+    description: "Thumbnails and the game icon for Roll a Fish. Thumbnails are 1920x1080, the icon is 512x512.",
     subsections: [
       {
         title: 'Thumbnails',
@@ -761,7 +761,7 @@ export const projects: Project[] = [
     id: 'bubble-ride-gfx',
     group: 'GFX',
     title: 'Bubble Ride Thumbnails and Icon',
-    description: "Thumbnails and the game icon for Bubble Ride. I made the art with an AI image tool (arena.ai), feeding it the game's own animals and art, then did the text, the fixes and the sizing myself. Thumbnails are 1920x1080, the icon is 512x512.",
+    description: "Thumbnails and the game icon for Bubble Ride. Thumbnails are 1920x1080, the icon is 512x512.",
     subsections: [
       {
         title: 'Thumbnails',
