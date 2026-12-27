@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { ReactNode } from 'react'
+import SkipIntro from '@/components/SkipIntro'
 
 /** Frame for the pages that live off the main one (Awards, Military RP). */
 export default function SubPageShell({
@@ -15,6 +16,7 @@ export default function SubPageShell({
 }) {
   return (
     <main style={{ background: '#0a0a0a', color: '#ffffff', minHeight: '100vh' }}>
+      <SkipIntro />
       <header style={{ padding: '72px 32px 48px', borderBottom: '1px solid #1a1a1a' }}>
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <Link

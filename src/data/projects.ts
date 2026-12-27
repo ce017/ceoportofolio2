@@ -752,7 +752,32 @@ export const projects: Project[] = [
         title: 'Game icon',
         square: true,
         images: [
-          '/projects/gfx/icon.png',
+          '/projects/gfx/icon-v2.png',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'bubble-ride-gfx',
+    group: 'GFX',
+    title: 'Bubble Ride Thumbnails and Icon',
+    description: "Thumbnails and the game icon for Bubble Ride. I made the art with an AI image tool (arena.ai), feeding it the game's own animals and art, then did the text, the fixes and the sizing myself. Thumbnails are 1920x1080, the icon is 512x512.",
+    subsections: [
+      {
+        title: 'Thumbnails',
+        images: [
+          '/projects/gfx/bubble-ride/01.jpg',
+          '/projects/gfx/bubble-ride/02.jpg',
+          '/projects/gfx/bubble-ride/03.jpg',
+          '/projects/gfx/bubble-ride/04.jpg',
+          '/projects/gfx/bubble-ride/05.jpg',
+        ],
+      },
+      {
+        title: 'Game icon',
+        square: true,
+        images: [
+          '/projects/gfx/bubble-ride/icon.png',
         ],
       },
     ],

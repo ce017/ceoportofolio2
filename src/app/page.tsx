@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import LoadingScreen from '@/components/LoadingScreen'
+import { introSeen, markIntroSeen } from '@/lib/introSeen'
 import ParticleBackground from '@/components/ParticleBackground'
 import Navbar from '@/components/Navbar'
 import CategoryNav from '@/components/CategoryNav'
@@ -15,11 +16,11 @@ import Contact from '@/components/sections/Contact'
 import Footer from '@/components/sections/Footer'
 
 export default function Home() {
-  const [loading, setLoading] = useState(true)
+  const [loading, setLoading] = useState(() => !introSeen())
 
   return (
     <main style={{ background: '#0a0a0a', color: '#ffffff' }}>
-      {loading && <LoadingScreen onDone={() => setLoading(false)} />}
+      {loading && <LoadingScreen onDone={() => { markIntroSeen(); setLoading(false) }} />}
       <ParticleBackground />
       <Navbar />
       {/* z-index 40: sits under the loading overlay (300) and the nav (50). */}
